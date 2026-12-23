@@ -1,0 +1,8 @@
+name: permission_queue_kit
+version: 0.1.0
+description: Serialize permission prompts and coalesce simultaneous requests for the same permission in Flutter apps.
+repository: https://github.com/kalai7788/permission_queue_kit
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dev_dependencies:
+  test: ^1.25.0
